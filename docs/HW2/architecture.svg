@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#244f63"/></marker></defs>
+<rect width="1100" height="760" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#173b51">
+<text x="55" y="58" font-size="30" font-weight="700">ПОС / Ports and Adapters</text>
+<text x="55" y="88" font-size="16" fill="#5a6d78">Один курс. Зависимости кода направлены к внутренним слоям.</text>
+<rect x="55" y="120" width="990" height="150" rx="12" fill="#eaf1f5" stroke="#b7ccd6"/>
+<text x="85" y="155" font-size="21" font-weight="700">Adapters / Composition root</text>
+<text x="85" y="190" font-size="18">ConsoleApp · InMemoryGradebookRepository · CsvResultExporter</text>
+<text x="85" y="225" font-size="17">main / Boost.DI: связывает экземпляры и задаёт их время жизни</text>
+<path d="M550 270 L550 316" fill="none" stroke="#244f63" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="325" width="990" height="150" rx="12" fill="#edf4f3" stroke="#b7ccd6"/>
+<text x="85" y="360" font-size="21" font-weight="700">Application / Ports</text>
+<text x="85" y="395" font-size="18">EvaluationFacade: сценарии, аналитика, подготовка экспорта</text>
+<text x="85" y="430" font-size="18">IGradebookRepository · IResultExporter: порты для внешних адаптеров</text>
+<path d="M550 475 L550 521" fill="none" stroke="#244f63" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="530" width="990" height="150" rx="12" fill="#f5f3ed" stroke="#b7ccd6"/>
+<text x="85" y="565" font-size="21" font-weight="700">Domain</text>
+<text x="85" y="600" font-size="18">Gradebook · Student · Criterion · Evaluation · StudentId · CriterionId</text>
+<text x="85" y="635" font-size="18">EvaluationFactory · ResultService · IResultPolicy (zero / strict)</text>
+<text x="55" y="720" font-size="16" fill="#5a6d78">Domain не зависит от консоли, файлов, CSV и Boost.DI. Подробные связи и сценарии: architecture.md.</text>
+</g></svg>
